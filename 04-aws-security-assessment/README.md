@@ -11,3 +11,5 @@
 ## 개인 담당 업무
 
 ## 프로젝트 상세 자료
+
+[📄 프로젝트 발표 자료(PDF) 보기](./04-aws-security-assessment.pdf)
